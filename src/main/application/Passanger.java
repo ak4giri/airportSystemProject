@@ -1,2 +1,7 @@
-package PACKAGE_NAME;public class Passanger {
+public class Passanger {
+    public Passanger (String name){
+
+    }
+
+
 }

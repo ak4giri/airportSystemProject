@@ -1,2 +1,3 @@
-package PACKAGE_NAME;public enum FlightType {
+public enum FlightType {
+    DEPARTURE, ARRIVAL
 }
