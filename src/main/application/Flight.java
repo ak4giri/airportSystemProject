@@ -1,12 +1,16 @@
+import sun.text.resources.cldr.FormatData;
+
 import java.util.ArrayList;
 import java.util.List;
 
 public class Flight {
     //сам полет как объект: должен содержать всех пассажиров, тип отправки.
-    private FlightType flightType;
+    private final FlightType flightType;
     private Aircraft aircraft;
     private List<Passanger> passangers;
     private Pilot pilot;
+
+
 
     public Flight(FlightType flightType) {
         this.flightType = flightType;
@@ -32,6 +36,7 @@ public class Flight {
         searchAircraft = new Thread(new Runnable() {
             public void run() {
                 //поток который будет регулярно чекать, есть ли новые самолеты доступные
+
             }
         });
     }

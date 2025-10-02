@@ -1,0 +1,15 @@
+Spring Data JPA - to store data about flights, passengers and pilots, etc.
+
+PostgreSQL - all the flights that have happened are going to be recorded, and only then the objects are going to be deleted.
+
+(WebSocket или SSE (Server-Sent Events)
+ Чтобы показывать в реальном времени изменения (новый рейс, пассажиры сели, рейс улетел).
+ Прямо из Spring можно пушить обновления на фронтенд.)
+
+ Thymeleaf  -  ? (Spring)
+
+ Spring Boot
+
+ Кэширование (Redis)
+
+ Docker  -  Запаковать всё в контейнеры: Spring Boot + PostgreSQL + Redis.
